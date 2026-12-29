@@ -1,0 +1,10 @@
+reference/
+**/.env
+**/.env.*
+!**/.env.example
+**/node_modules/
+**/.venv/
+**/dist/
+**/__pycache__/
+**/.pytest_cache/
+**/*.log

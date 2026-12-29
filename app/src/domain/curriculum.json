@@ -1,0 +1,1747 @@
+{
+  "DB": [
+    [
+      [
+        1,
+        "IS1101",
+        "IS fundamentals",
+        2,
+        "C"
+      ],
+      [
+        1,
+        "IS1102",
+        "Structured coding",
+        2,
+        "C"
+      ],
+      [
+        1,
+        "IS1103",
+        "Coding lab",
+        1,
+        "C"
+      ],
+      [
+        1,
+        "IS1104",
+        "IS theory",
+        2,
+        "C"
+      ],
+      [
+        1,
+        "IS1105",
+        "Computer organisation",
+        2,
+        "C"
+      ],
+      [
+        1,
+        "IS1106",
+        "Web foundations",
+        2,
+        "C"
+      ],
+      [
+        1,
+        "IS1107",
+        "IT productivity",
+        1,
+        "C"
+      ],
+      [
+        1,
+        "IS1108",
+        "Maths foundations",
+        2,
+        "C"
+      ],
+      [
+        1,
+        "IS1109",
+        "Probability & stats",
+        2,
+        "C"
+      ],
+      [
+        1,
+        "IS1110",
+        "Communication I",
+        2,
+        "N"
+      ],
+      [
+        1,
+        "IS1111",
+        "Academic integrity",
+        1,
+        "N"
+      ],
+      [
+        1,
+        "IS-EGP-1101",
+        "General English I",
+        2,
+        "N"
+      ],
+      [
+        2,
+        "IS2101",
+        "OOP",
+        2,
+        "C"
+      ],
+      [
+        2,
+        "IS2102",
+        "OOP lab",
+        1,
+        "C"
+      ],
+      [
+        2,
+        "IS2103",
+        "Emerging IS tech",
+        1,
+        "C"
+      ],
+      [
+        2,
+        "IS2104",
+        "Databases",
+        2,
+        "C"
+      ],
+      [
+        2,
+        "IS2105",
+        "DBMS lab",
+        1,
+        "C"
+      ],
+      [
+        2,
+        "IS2106",
+        "Systems analysis & design",
+        1,
+        "C"
+      ],
+      [
+        2,
+        "IS2107",
+        "Professional & social issues",
+        1,
+        "C"
+      ],
+      [
+        2,
+        "IS2108",
+        "HCI",
+        2,
+        "C"
+      ],
+      [
+        2,
+        "IS2109",
+        "Information security",
+        2,
+        "C"
+      ],
+      [
+        2,
+        "IS2110",
+        "Project planning",
+        1,
+        "C"
+      ],
+      [
+        2,
+        "IS2111",
+        "Advanced maths",
+        2,
+        "C"
+      ],
+      [
+        2,
+        "IS2112",
+        "Communication II",
+        2,
+        "N"
+      ],
+      [
+        2,
+        "IS-EGP-1201",
+        "General English II",
+        2,
+        "N"
+      ],
+      [
+        3,
+        "IS3101",
+        "OO analysis & design",
+        2,
+        "C"
+      ],
+      [
+        3,
+        "IS3102",
+        "Algorithms & data structures",
+        2,
+        "C"
+      ],
+      [
+        3,
+        "IS3103",
+        "IT governance",
+        2,
+        "C"
+      ],
+      [
+        3,
+        "IS3104",
+        "Software engineering",
+        2,
+        "C"
+      ],
+      [
+        3,
+        "IS3105",
+        "Risk in IS",
+        2,
+        "C"
+      ],
+      [
+        3,
+        "IS3106",
+        "Sustainable IS",
+        1,
+        "C"
+      ],
+      [
+        3,
+        "IS3107",
+        "MIS",
+        2,
+        "C"
+      ],
+      [
+        3,
+        "IS3108",
+        "E-business",
+        1,
+        "C"
+      ],
+      [
+        3,
+        "IS3109",
+        "Digital innovation",
+        2,
+        "C"
+      ],
+      [
+        3,
+        "IS-EAP-2101",
+        "Academic English I",
+        2,
+        "N"
+      ],
+      [
+        4,
+        "IS4101",
+        "IT audit",
+        2,
+        "C"
+      ],
+      [
+        4,
+        "IS4102",
+        "Web development",
+        2,
+        "C"
+      ],
+      [
+        4,
+        "IS4103",
+        "Operating systems",
+        2,
+        "C"
+      ],
+      [
+        4,
+        "IS4104",
+        "Systems administration",
+        2,
+        "C"
+      ],
+      [
+        4,
+        "IS4105",
+        "IT procurement",
+        1,
+        "C"
+      ],
+      [
+        4,
+        "IS4106",
+        "Software architecture",
+        2,
+        "C"
+      ],
+      [
+        4,
+        "IS4107",
+        "Computing ethics",
+        1,
+        "C"
+      ],
+      [
+        4,
+        "IS4108",
+        "IS strategy",
+        1,
+        "C"
+      ],
+      [
+        4,
+        "IS4109",
+        "Agile development",
+        2,
+        "C"
+      ],
+      [
+        4,
+        "IS4110",
+        "IS capstone",
+        2,
+        "C"
+      ],
+      [
+        4,
+        "IS-EAP-2201",
+        "Academic English II",
+        2,
+        "N"
+      ],
+      [
+        5,
+        "IS5101",
+        "Innovation & enterprise",
+        1,
+        "C"
+      ],
+      [
+        5,
+        "IS5102",
+        "Enterprise architecture",
+        1,
+        "C"
+      ],
+      [
+        5,
+        "IS5103",
+        "HPC",
+        2,
+        "C"
+      ],
+      [
+        5,
+        "IS5104",
+        "Software processes",
+        1,
+        "C"
+      ],
+      [
+        5,
+        "IS5105",
+        "Business processes",
+        2,
+        "C"
+      ],
+      [
+        5,
+        "IS5106",
+        "UI/UX lab",
+        1,
+        "C"
+      ],
+      [
+        5,
+        "IS5107",
+        "Project management lab",
+        1,
+        "C"
+      ],
+      [
+        5,
+        "IS5108",
+        "BI",
+        2,
+        "C"
+      ],
+      [
+        5,
+        "IS5109",
+        "Community IS project",
+        1,
+        "C"
+      ],
+      [
+        5,
+        "IS-EBP-3101",
+        "Business English",
+        2,
+        "N"
+      ],
+      [
+        5,
+        "IS5110",
+        "Advanced databases",
+        2,
+        "E"
+      ],
+      [
+        5,
+        "IS5111",
+        "Networking",
+        2,
+        "E"
+      ],
+      [
+        5,
+        "IS5112",
+        "Patterns & antipatterns",
+        2,
+        "E"
+      ],
+      [
+        5,
+        "IS5113",
+        "Software QA",
+        2,
+        "E"
+      ],
+      [
+        5,
+        "IS5114",
+        "Analytics & data mining",
+        2,
+        "E"
+      ],
+      [
+        6,
+        "IS6101",
+        "Industry training",
+        6,
+        "C"
+      ],
+      [
+        7,
+        "IS7101",
+        "Research methods",
+        2,
+        "C"
+      ],
+      [
+        7,
+        "IS7102",
+        "IT law",
+        1,
+        "C"
+      ],
+      [
+        7,
+        "IS7103",
+        "Process simulation",
+        2,
+        "C"
+      ],
+      [
+        7,
+        "IS7104",
+        "Enterprise ontologies",
+        2,
+        "C"
+      ],
+      [
+        7,
+        "IS7105",
+        "Management & behaviour",
+        1,
+        "C"
+      ],
+      [
+        7,
+        "IS7106",
+        "Cloud computing",
+        2,
+        "C"
+      ],
+      [
+        7,
+        "IS7107",
+        "Mobile development",
+        1,
+        "E"
+      ],
+      [
+        7,
+        "IS7108",
+        "Web services",
+        2,
+        "E"
+      ],
+      [
+        7,
+        "IS7109",
+        "GIS",
+        2,
+        "E"
+      ],
+      [
+        7,
+        "IS7110",
+        "Statistical inference",
+        1,
+        "E"
+      ],
+      [
+        7,
+        "IS7111",
+        "Advanced coding lab",
+        1,
+        "E"
+      ],
+      [
+        7,
+        "IS7112",
+        "Machine learning",
+        2,
+        "E"
+      ],
+      [
+        8,
+        "IS8101",
+        "IS research project",
+        8,
+        "C"
+      ],
+      [
+        8,
+        "IS8102",
+        "IT & business alignment",
+        2,
+        "C"
+      ],
+      [
+        8,
+        "IS8103",
+        "HR management",
+        2,
+        "C"
+      ],
+      [
+        8,
+        "IS8104",
+        "Science communication",
+        1,
+        "C"
+      ],
+      [
+        8,
+        "IS8105",
+        "Economics of IS",
+        2,
+        "C"
+      ],
+      [
+        8,
+        "IS8106",
+        "Systems security",
+        2,
+        "C"
+      ],
+      [
+        8,
+        "IS8107",
+        "Supply chains",
+        2,
+        "E"
+      ],
+      [
+        8,
+        "IS8108",
+        "Advanced networking",
+        2,
+        "E"
+      ],
+      [
+        8,
+        "IS8109",
+        "Process mining",
+        2,
+        "E"
+      ],
+      [
+        8,
+        "IS8110",
+        "Digital business models",
+        1,
+        "E"
+      ],
+      [
+        8,
+        "IS8111",
+        "Game development",
+        2,
+        "E"
+      ]
+    ],
+    [
+      [
+        1,
+        "SE1101",
+        "Computer organisation",
+        2,
+        "C"
+      ],
+      [
+        1,
+        "SE1102",
+        "Intro programming",
+        2,
+        "C"
+      ],
+      [
+        1,
+        "SE1103",
+        "Requirements basics",
+        2,
+        "C"
+      ],
+      [
+        1,
+        "SE1104",
+        "Software processes",
+        2,
+        "C"
+      ],
+      [
+        1,
+        "SE1105",
+        "Professional & social issues",
+        2,
+        "C"
+      ],
+      [
+        1,
+        "SE1106",
+        "Maths foundations",
+        2,
+        "C"
+      ],
+      [
+        1,
+        "SE1107",
+        "Statistics basics",
+        2,
+        "C"
+      ],
+      [
+        1,
+        "SE1108",
+        "Communication I",
+        2,
+        "N"
+      ],
+      [
+        1,
+        "SE1109",
+        "Academic integrity",
+        1,
+        "N"
+      ],
+      [
+        1,
+        "SE-EGP-1101",
+        "General English I",
+        2,
+        "N"
+      ],
+      [
+        2,
+        "SE2101",
+        "Algorithms & complexity",
+        2,
+        "C"
+      ],
+      [
+        2,
+        "SE2102",
+        "DBMS",
+        2,
+        "C"
+      ],
+      [
+        2,
+        "SE2103",
+        "OS basics",
+        2,
+        "C"
+      ],
+      [
+        2,
+        "SE2104",
+        "OOP",
+        2,
+        "C"
+      ],
+      [
+        2,
+        "SE2105",
+        "Requirements documentation",
+        2,
+        "C"
+      ],
+      [
+        2,
+        "SE2106",
+        "Process implementation",
+        2,
+        "C"
+      ],
+      [
+        2,
+        "SE2107",
+        "Analysis basics",
+        2,
+        "C"
+      ],
+      [
+        2,
+        "SE2108",
+        "Advanced maths",
+        2,
+        "C"
+      ],
+      [
+        2,
+        "SE2109",
+        "Communication II",
+        2,
+        "N"
+      ],
+      [
+        2,
+        "SE-EGP-1201",
+        "General English II",
+        2,
+        "N"
+      ],
+      [
+        3,
+        "SE3101",
+        "Networking protocols",
+        2,
+        "C"
+      ],
+      [
+        3,
+        "SE3102",
+        "Formal methods",
+        2,
+        "C"
+      ],
+      [
+        3,
+        "SE3103",
+        "OO analysis & design",
+        2,
+        "C"
+      ],
+      [
+        3,
+        "SE3104",
+        "Validating requirements",
+        2,
+        "C"
+      ],
+      [
+        3,
+        "SE3105",
+        "Design concepts",
+        2,
+        "C"
+      ],
+      [
+        3,
+        "SE3106",
+        "Web technologies",
+        2,
+        "C"
+      ],
+      [
+        3,
+        "SE3107",
+        "SE foundations",
+        2,
+        "C"
+      ],
+      [
+        3,
+        "SE-EAP-2101",
+        "Academic English I",
+        2,
+        "N"
+      ],
+      [
+        4,
+        "SE4101",
+        "Security basics",
+        2,
+        "C"
+      ],
+      [
+        4,
+        "SE4102",
+        "Software V&V",
+        2,
+        "C"
+      ],
+      [
+        4,
+        "SE4103",
+        "Configuration management",
+        2,
+        "C"
+      ],
+      [
+        4,
+        "SE4104",
+        "Software projects",
+        2,
+        "C"
+      ],
+      [
+        4,
+        "SE4105",
+        "HCI design",
+        2,
+        "C"
+      ],
+      [
+        4,
+        "SE4106",
+        "Web systems project",
+        3,
+        "C"
+      ],
+      [
+        4,
+        "SE4107",
+        "Industry visits",
+        1,
+        "C"
+      ],
+      [
+        4,
+        "SE4108",
+        "Risk management",
+        2,
+        "C"
+      ],
+      [
+        4,
+        "SE4109",
+        "Communication",
+        2,
+        "C"
+      ],
+      [
+        4,
+        "SE4110",
+        "MIS",
+        2,
+        "C"
+      ],
+      [
+        4,
+        "SE-EAP-2201",
+        "Academic English II",
+        2,
+        "N"
+      ],
+      [
+        5,
+        "SE5101",
+        "Computer & network security",
+        2,
+        "C"
+      ],
+      [
+        5,
+        "SE5102",
+        "Testing software",
+        2,
+        "C"
+      ],
+      [
+        5,
+        "SE5103",
+        "Product assurance",
+        2,
+        "C"
+      ],
+      [
+        5,
+        "SE5104",
+        "SE mini project",
+        3,
+        "C"
+      ],
+      [
+        5,
+        "SE5105",
+        "Software evolution",
+        1,
+        "C"
+      ],
+      [
+        5,
+        "SE-EBP-3101",
+        "Business English",
+        2,
+        "N"
+      ],
+      [
+        5,
+        "SE5106",
+        "IT audit",
+        2,
+        "E"
+      ],
+      [
+        5,
+        "SE5107",
+        "HR management",
+        2,
+        "E"
+      ],
+      [
+        5,
+        "SE5108",
+        "GIS",
+        2,
+        "E"
+      ],
+      [
+        5,
+        "SE5109",
+        "Transport & logistics",
+        2,
+        "E"
+      ],
+      [
+        5,
+        "SE5110",
+        "BI",
+        2,
+        "E"
+      ],
+      [
+        6,
+        "SE6101",
+        "Community software project",
+        3,
+        "C"
+      ],
+      [
+        6,
+        "SE6102",
+        "Cloud computing",
+        2,
+        "C"
+      ],
+      [
+        6,
+        "SE6103",
+        "Distributed & parallel systems",
+        2,
+        "C"
+      ],
+      [
+        6,
+        "SE6104",
+        "Advanced DBMS",
+        2,
+        "C"
+      ],
+      [
+        6,
+        "SE6105",
+        "Software architecture",
+        2,
+        "C"
+      ],
+      [
+        6,
+        "SE6106",
+        "Design patterns",
+        2,
+        "C"
+      ],
+      [
+        6,
+        "SE6107",
+        "Design evaluation",
+        2,
+        "C"
+      ],
+      [
+        6,
+        "SE6108",
+        "Current SE topics",
+        1,
+        "C"
+      ],
+      [
+        6,
+        "SE6109",
+        "Enterprise ontologies",
+        2,
+        "E"
+      ],
+      [
+        6,
+        "SE6110",
+        "SE economics",
+        2,
+        "E"
+      ],
+      [
+        6,
+        "SE6111",
+        "Social computing",
+        2,
+        "E"
+      ],
+      [
+        6,
+        "SE6112",
+        "Semantic web",
+        2,
+        "E"
+      ],
+      [
+        6,
+        "SE6113",
+        "Robotics",
+        2,
+        "E"
+      ],
+      [
+        7,
+        "SE7101",
+        "Industry training",
+        6,
+        "C"
+      ],
+      [
+        8,
+        "SE8101",
+        "SE research project",
+        8,
+        "C"
+      ],
+      [
+        8,
+        "SE8102",
+        "Research methods",
+        2,
+        "C"
+      ],
+      [
+        8,
+        "SE8103",
+        "SOA",
+        2,
+        "C"
+      ],
+      [
+        8,
+        "SE8104",
+        "Analysis & reporting",
+        2,
+        "C"
+      ],
+      [
+        8,
+        "SE8105",
+        "Machine learning",
+        2,
+        "C"
+      ],
+      [
+        8,
+        "SE8106",
+        "Mobile computing",
+        2,
+        "C"
+      ],
+      [
+        8,
+        "SE8107",
+        "Refactoring",
+        2,
+        "C"
+      ],
+      [
+        8,
+        "SE8108",
+        "Game design & development",
+        2,
+        "E"
+      ],
+      [
+        8,
+        "SE8109",
+        "Data mining",
+        2,
+        "E"
+      ],
+      [
+        8,
+        "SE8110",
+        "Big data",
+        2,
+        "E"
+      ],
+      [
+        8,
+        "SE8111",
+        "AI",
+        2,
+        "E"
+      ]
+    ],
+    [
+      [
+        1,
+        "DS1101",
+        "Data science basics",
+        1,
+        "C"
+      ],
+      [
+        1,
+        "DS1102",
+        "Intro programming",
+        2,
+        "C"
+      ],
+      [
+        1,
+        "DS1103",
+        "Calculus",
+        2,
+        "C"
+      ],
+      [
+        1,
+        "DS1104",
+        "Statistics basics",
+        2,
+        "C"
+      ],
+      [
+        1,
+        "DS1105",
+        "DBMS",
+        2,
+        "C"
+      ],
+      [
+        1,
+        "DS1106",
+        "Computer organisation",
+        2,
+        "C"
+      ],
+      [
+        1,
+        "DS1107",
+        "Society & data",
+        1,
+        "C"
+      ],
+      [
+        1,
+        "DS1108",
+        "Web coding I",
+        2,
+        "C"
+      ],
+      [
+        1,
+        "DS1109",
+        "Communication I",
+        0,
+        "N"
+      ],
+      [
+        1,
+        "DS1110",
+        "Academic integrity",
+        0,
+        "N"
+      ],
+      [
+        1,
+        "DS-EGP-1101",
+        "General English I",
+        0,
+        "N"
+      ],
+      [
+        2,
+        "DS2101",
+        "Operating systems",
+        2,
+        "C"
+      ],
+      [
+        2,
+        "DS2102",
+        "Data structures",
+        2,
+        "C"
+      ],
+      [
+        2,
+        "DS2103",
+        "Linear algebra",
+        2,
+        "C"
+      ],
+      [
+        2,
+        "DS2104",
+        "OOP",
+        2,
+        "C"
+      ],
+      [
+        2,
+        "DS2105",
+        "DS capstone I",
+        2,
+        "C"
+      ],
+      [
+        2,
+        "DS2106",
+        "Algorithm analysis",
+        2,
+        "C"
+      ],
+      [
+        2,
+        "DS2107",
+        "Systems analysis & design",
+        2,
+        "C"
+      ],
+      [
+        2,
+        "DS2108",
+        "Data preparation",
+        1,
+        "C"
+      ],
+      [
+        2,
+        "DS2109",
+        "Communication II",
+        0,
+        "N"
+      ],
+      [
+        2,
+        "DS-EGP-1201",
+        "General English II",
+        0,
+        "N"
+      ],
+      [
+        3,
+        "DS3101",
+        "Probability",
+        2,
+        "C"
+      ],
+      [
+        3,
+        "DS3102",
+        "Regression",
+        2,
+        "C"
+      ],
+      [
+        3,
+        "DS3103",
+        "Multivariable calculus",
+        2,
+        "C"
+      ],
+      [
+        3,
+        "DS3104",
+        "Applied analytics",
+        1,
+        "C"
+      ],
+      [
+        3,
+        "DS3105",
+        "Networking",
+        2,
+        "C"
+      ],
+      [
+        3,
+        "DS3106",
+        "Data warehouses",
+        2,
+        "C"
+      ],
+      [
+        3,
+        "DS3107",
+        "Web coding II",
+        2,
+        "C"
+      ],
+      [
+        3,
+        "DS-EAP-2101",
+        "Academic English I",
+        0,
+        "N"
+      ],
+      [
+        4,
+        "DS4101",
+        "Advanced DBMS",
+        2,
+        "C"
+      ],
+      [
+        4,
+        "DS4102",
+        "Technical writing",
+        1,
+        "C"
+      ],
+      [
+        4,
+        "DS4103",
+        "Software engineering",
+        2,
+        "C"
+      ],
+      [
+        4,
+        "DS4104",
+        "Visualising data",
+        2,
+        "C"
+      ],
+      [
+        4,
+        "DS4105",
+        "DS capstone II",
+        2,
+        "C"
+      ],
+      [
+        4,
+        "DS4106",
+        "Applied mining",
+        2,
+        "C"
+      ],
+      [
+        4,
+        "DS4107",
+        "Professional issues",
+        2,
+        "C"
+      ],
+      [
+        4,
+        "DS4108",
+        "BI",
+        2,
+        "C"
+      ],
+      [
+        4,
+        "DS4109",
+        "Discrete maths",
+        2,
+        "C"
+      ],
+      [
+        4,
+        "DS4110",
+        "AI",
+        2,
+        "C"
+      ],
+      [
+        4,
+        "DS-EAP-2201",
+        "Academic English II",
+        0,
+        "N"
+      ],
+      [
+        5,
+        "DS5101",
+        "Semantic web",
+        2,
+        "C"
+      ],
+      [
+        5,
+        "DS5102",
+        "Time series & forecasting",
+        2,
+        "C"
+      ],
+      [
+        5,
+        "DS5103",
+        "Info security",
+        2,
+        "C"
+      ],
+      [
+        5,
+        "DS5104",
+        "Machine learning",
+        2,
+        "C"
+      ],
+      [
+        5,
+        "DS5105",
+        "Linear programming",
+        2,
+        "C"
+      ],
+      [
+        5,
+        "DS5106",
+        "Graph theory",
+        2,
+        "C"
+      ],
+      [
+        5,
+        "DS-EBP-3101",
+        "Business English",
+        0,
+        "N"
+      ],
+      [
+        5,
+        "DS5107",
+        "Image processing",
+        2,
+        "E"
+      ],
+      [
+        5,
+        "DS5108",
+        "Mobile computing",
+        2,
+        "E"
+      ],
+      [
+        5,
+        "DS5109",
+        "Bioinformatics",
+        2,
+        "E"
+      ],
+      [
+        5,
+        "DS5110",
+        "HR management",
+        2,
+        "E"
+      ],
+      [
+        5,
+        "DS5111",
+        "Distributed & parallel computing",
+        2,
+        "E"
+      ],
+      [
+        6,
+        "DS6101",
+        "Deep learning basics",
+        1,
+        "C"
+      ],
+      [
+        6,
+        "DS6102",
+        "Bayesian & graphical models",
+        2,
+        "C"
+      ],
+      [
+        6,
+        "DS6103",
+        "Optimisation",
+        2,
+        "C"
+      ],
+      [
+        6,
+        "DS6104",
+        "Industry training",
+        6,
+        "C"
+      ],
+      [
+        6,
+        "DS6105",
+        "Web services",
+        2,
+        "E"
+      ],
+      [
+        6,
+        "DS6106",
+        "Cloud computing",
+        2,
+        "E"
+      ],
+      [
+        6,
+        "DS6107",
+        "Business processes",
+        2,
+        "E"
+      ],
+      [
+        6,
+        "DS6108",
+        "Software QA",
+        2,
+        "E"
+      ],
+      [
+        6,
+        "DS6109",
+        "Anomalies & fraud",
+        2,
+        "E"
+      ],
+      [
+        7,
+        "DS7101",
+        "Research methods",
+        2,
+        "C"
+      ],
+      [
+        7,
+        "DS7102",
+        "Advanced deep learning",
+        2,
+        "C"
+      ],
+      [
+        7,
+        "DS7103",
+        "DS trends",
+        1,
+        "C"
+      ],
+      [
+        7,
+        "DS7104",
+        "Numerical methods",
+        2,
+        "C"
+      ],
+      [
+        7,
+        "DS7105",
+        "NLP",
+        2,
+        "C"
+      ],
+      [
+        7,
+        "DS7106",
+        "Enterprise & innovation",
+        2,
+        "E"
+      ],
+      [
+        7,
+        "DS7107",
+        "IoT",
+        2,
+        "E"
+      ],
+      [
+        7,
+        "DS7108",
+        "Patterns & antipatterns",
+        2,
+        "E"
+      ],
+      [
+        7,
+        "DS7109",
+        "Ontologies",
+        2,
+        "E"
+      ],
+      [
+        7,
+        "DS7110",
+        "Blockchain & crypto",
+        2,
+        "E"
+      ],
+      [
+        8,
+        "DS8101",
+        "DS research project",
+        8,
+        "C"
+      ],
+      [
+        8,
+        "DS8102",
+        "Web analytics & retrieval",
+        2,
+        "C"
+      ],
+      [
+        8,
+        "DS8103",
+        "Reinforcement learning",
+        2,
+        "C"
+      ],
+      [
+        8,
+        "DS8104",
+        "Computational intelligence",
+        2,
+        "C"
+      ],
+      [
+        8,
+        "DS8105",
+        "Applied business analytics",
+        1,
+        "C"
+      ],
+      [
+        8,
+        "DS8106",
+        "GIS",
+        2,
+        "E"
+      ],
+      [
+        8,
+        "DS8107",
+        "Digital forensics",
+        2,
+        "E"
+      ],
+      [
+        8,
+        "DS8108",
+        "Process simulation",
+        2,
+        "E"
+      ],
+      [
+        8,
+        "DS8109",
+        "Robotics",
+        2,
+        "E"
+      ]
+    ]
+  ],
+  "point": {
+    "A+": 4,
+    "A": 4,
+    "A-": 3.7,
+    "B+": 3.3,
+    "B": 3,
+    "B-": 2.7,
+    "C+": 2.3,
+    "C": 2,
+    "C-": 1.7,
+    "D+": 1.3,
+    "D": 1,
+    "E": 0
+  },
+  "requirements": [
+    [
+      0,
+      0,
+      0,
+      0,
+      6,
+      0,
+      4,
+      4
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      4,
+      4,
+      0,
+      4
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      4,
+      2,
+      4,
+      2
+    ]
+  ],
+  "wt": [
+    0.2,
+    0.2,
+    0.3,
+    0.3
+  ],
+  "programs": [
+    "Information Systems",
+    "Software Engineering",
+    "Data Science"
+  ]
+}

@@ -1,0 +1,6 @@
+-r requirements.txt
+uvicorn
+python-dotenv
+pytest
+httpx
+pip-audit
